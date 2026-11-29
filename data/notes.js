@@ -9,7 +9,7 @@ window.SITE_NOTES = [
     id: "note-1795963736420",
     date: "2026-11-29",
     content: "",
-    images: ["notes/images/greentext_#1.png", "notes/images/Abdominal Chamber of the unchained (☍).jpg"],
+    images: ["notes/images/greentext_1.png", "notes/images/Abdominal Chamber of the unchained (☍).jpg"],
     tags: ["thoughts", "GOD"]
   },
   {
