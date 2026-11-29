@@ -6,6 +6,13 @@
 
 window.SITE_NOTES = [
   {
+    id: "note-1795963736420",
+    date: "2026-11-29",
+    content: "",
+    images: ["notes/images/greentext_#1.png", "notes/images/Abdominal Chamber of the unchained (☍).jpg"],
+    tags: ["thoughts", "GOD"]
+  },
+  {
     id: "note-1795538820715",
     date: "2026-11-24",
     content: "The Ego and Its Own #1",
